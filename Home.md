@@ -4,7 +4,7 @@ This guide documents the UART commands available for controlling two motors via 
 
 ---
 
-## 📌 General Format
+## General Format
 
 ### Human-readable commands:
 ```
@@ -18,7 +18,7 @@ This guide documents the UART commands available for controlling two motors via 
 
 ---
 
-## 📘 Human-Readable Command List (`#` prefix)
+## Human-Readable Command List (`#` prefix)
 
 ### `PWM`
 Control motor in open-loop (direct PWM control).
@@ -140,7 +140,7 @@ Reset encoder position to 0 or a specific value.
 
 ---
 
-## ⚡ Machine Command List (`@` prefix)
+## Machine Command List (`@` prefix)
 
 Shorter format for compact control, using the pattern:
 ```
@@ -195,7 +195,7 @@ Shorter format for compact control, using the pattern:
 
 ---
 
-## 🧪 Example Commands
+## Example Commands
 
 | Action                      | Command          |
 |----------------------------|------------------|
@@ -207,7 +207,7 @@ Shorter format for compact control, using the pattern:
 
 ---
 
-## 🧾 Error Responses
+## Error Responses
 
 - `"COMMAND PARSING FAILED"`: Indicates invalid or malformed commands.
 - `"Motor id out of range"`: Motor ID not 1 or 2.
