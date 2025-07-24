@@ -183,7 +183,7 @@ Shorter format for compact control, using the pattern:
 
 ---
 
-## 🛠 UART Behavior
+## UART Behavior
 
 - **Start Byte**:
   - `#` = human command
