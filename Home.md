@@ -1,20 +1,9 @@
-# UART Motor Control Command Guide
+# DuoDrive Wiki
 
-This guide documents the UART commands available for controlling two motors via a serial interface. Commands must begin with either `#` (for human-readable commands) or `@` (for machine/short format), and end with a newline (`\n`).
+This is the start page of DuoDrive Wiki, check out the 
 
 ---
 
-## General Format
-
-### Human-readable commands:
-```
-#<COMMAND> <motor_id> [arguments...]\n
-```
-
-### Machine format commands:
-```
-@<CMD><motor_id> [value]\n
-```
 
 ---
 
